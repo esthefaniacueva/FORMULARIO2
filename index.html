@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>FormulariO</title>
+    </head>
+    <body>
+        <center>
+            <h2>FORMULARIO DE REGISTRO</h2> 
+        </center>
+
+        <h3>Ingrese sus datos personales</h3>
+        <form action="" method="post">
+            <table border="0" cellpadding="5">
+                <tr>
+                    <td><label for="nombre">Nombres:</label></td>
+                    <td><input type="text" id="nombre" name="nombre" required></td>
+                </tr>
+                <tr>
+                    <td><label for="cedula">Número de cédula:</label></td>
+                    <td><input type="text" id="cedula" name="cedula" required></td>
+                </tr>
+                <tr>
+                    <td><label for="fecha">Fecha de nacimiento:</label></td>
+                    <td><input type="date" id="fecha" name="fecha" required></td>
+                </tr>
+                <tr>
+                    <td><label for="ciudad">Ciudad:</label></td>
+                    <td><input type="text" id="ciudad" name="ciudad"></td>
+                </tr>
+                <tr>
+                    <td><label for="correo">Correo:</label></td>
+                    <td><input type="email" id="correo" name="correo"></td>
+                </tr>
+                <tr>
+                    <td><label for="telefono">Teléfono:</label></td>
+                    <td><input type="tel" id="telefono" name="telefono"></td>
+                </tr>
+                <tr>
+                    <td><label for="direccion">Dirección:</label></td>
+                    <td><textarea id="direccion" name="direccion" rows="3" cols="30"></textarea></td>
+                </tr>
+                <tr>
+                    <td><label for="estado">Estado civil:</label></td>
+                    <td>
+                        <select id="estado" name="estado">
+                            <option value="">Seleccione...</option>
+                            <option value="soltero">Soltero/a</option>
+                            <option value="casado">Casado/a</option>
+                            <option value="divorciado">Divorciado/a</option>
+                            <option value="viudo">Viudo/a</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label for="etnia">Etnia:</label></td>
+                    <td>
+                        <select id="etnia" name="etnia">
+                            <option value="">Seleccione...</option>
+                            <option value="mestizo">Mestizo/a</option>
+                            <option value="indigena">Indígena</option>
+                            <option value="afrodescendiente">Afrodescendiente</option>
+                            <option value="blanco">Blanco/a</option>
+                            <option value="otro">Otro</option>
+                        </select>
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Género:</label></td>
+                    <td>
+                        <input type="radio" name="genero" value="masculino"> Masculino
+                        <input type="radio" name="genero" value="femenino"> Femenino
+                        <input type="radio" name="genero" value="otro"> Otro
+                    </td>
+                </tr>
+                <tr>
+                    <td><label>Hábitos:</label></td>
+                    <td>
+                        <input type="checkbox" name="habitos" value="fuma"> Fuma
+                        <input type="checkbox" name="habitos" value="alcohol"> Toma alcohol
+                        <input type="checkbox" name="habitos" value="drogas"> Consume drogas
+                    </td>
+                </tr>
+                <tr>
+                    <td colspan="2" style="text-align: center;">
+                        <input type="submit" value="Enviar" 
+                               style="background-color:#4A90E2; color:white; border:none; padding:6px 12px; border-radius:5px; cursor:pointer;">
+                        <input type="reset" value="Limpiar" 
+                               style="background-color:#4A90E2; color:white; border:none; padding:6px 12px; border-radius:5px; cursor:pointer;">
+                    </td>
+                </tr>
+            </table>
+        </form>
+    </body>
+</html>
